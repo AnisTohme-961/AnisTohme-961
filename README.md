@@ -4,7 +4,7 @@
 🧑‍🏫 **Private Tutor in Math, Physics, and Chemistry — every single moment of it is a joy**  
 :beginner: **Backend Developer in progress: Node.js, Express.js, MongoDB, Mongoose**  
 📱 **Building production Flutter apps with Firebase, Supabase, and Node.js**  
-🌐 **Personal website: anistohme.com — self-hosted on a VPS using Docker + Nginx (reverse proxy, HTTPS with Let's Encrypt)**  
+🌐 **School website: www.123autismschool.com — self-hosted on a VPS using Docker + Nginx (reverse proxy, HTTPS with Let's Encrypt)**  
 🛠 **Tech Stack: Flutter • Dart • Firebase (Auth, Firestore, FCM, Crashlytics) • Supabase • Node.js • Express • MongoDB • Docker • Nginx • Linux • Git • Codemagic CI/CD**  
 :coffee: **Coffeeholic**  
 💬 **Self Motivation and Dedication are the most important factors to reach your goals**  
