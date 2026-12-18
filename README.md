@@ -1,6 +1,6 @@
 # **My Bio**
 
-:computer: **Computer Science Graduate**<br>
+💻 **CS Graduate • Full-Stack Web Developer • Mobile App Developer • Junior DevOps Engineer**<br>
 🧑‍🏫 **Private Tutor in Math, Physics, and Chemistry — every single moment of it is a joy**<br>
 :beginner: **Backend Developer in progress: Node.js, Express.js, MongoDB, Mongoose**<br>
 📱 **Building production Flutter apps with Firebase, Supabase, and Node.js**<br>
