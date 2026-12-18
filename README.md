@@ -3,7 +3,7 @@
 💻 **CS Graduate • Full-Stack Web Developer • Mobile App Developer • Junior DevOps Engineer**<br>
 🧑‍🏫 **Private Tutor in Math, Physics, and Chemistry — every single moment of it is a joy**<br>
 :beginner: **Backend Developer in progress: Node.js, Express.js, MongoDB, Mongoose**<br>
-📱 **Building production Flutter apps with Firebase, Supabase, and Node.js**<br>
+📱 **Mobile App Developer: production Flutter apps with Firebase, Supabase, and Node.js**<br>
 🌐 **School website: www.123autismschool.com — Node.js + Express + MongoDB/Mongoose + Bootstrap, deployed on a self-managed VPS with Docker + Nginx (reverse proxy, HTTPS via Let's Encrypt)**<br>
 🧩 **Website features: authentication, admin dashboard, content management, responsive Bootstrap UI**<br>
 🛠 **Tech Stack: Flutter • Dart • Firebase (Auth, Firestore, FCM, Crashlytics) • Supabase • Node.js • Express • MongoDB • Mongoose • Bootstrap • Docker • Nginx • Linux • Git • Codemagic CI/CD**<br>
