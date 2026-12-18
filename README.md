@@ -1,10 +1,14 @@
 # **My Bio**
 
-:computer: **I am a Computer Science Graduate** \
-🧑‍🏫 **Private Tutor in Math, Physics and Chemistry who enjoys every single moment of it** \
-:beginner: **I am currently learning BackEnd technologies and NoSQL Database (NodeJS, ExpressJS, MongoDb, and Mongoose)** \
-:coffee: **Coffeeholic** \
-💬 **Self Motivation and Dedication are the most important factors to reach your goals** \
-:email: **anistohme@hotmail.com | | anistohme71@gmail.com** \
+:computer: **Computer Science Graduate**  
+🧑‍🏫 **Private Tutor in Math, Physics, and Chemistry — every single moment of it is a joy**  
+:beginner: **Backend Developer in progress: Node.js, Express.js, MongoDB, Mongoose**  
+📱 **Building production Flutter apps with Firebase, Supabase, and Node.js**  
+🌐 **Personal website: anistohme.com — self-hosted on a VPS using Docker + Nginx (reverse proxy, HTTPS with Let's Encrypt)**  
+🛠 **Tech Stack: Flutter • Dart • Firebase (Auth, Firestore, FCM, Crashlytics) • Supabase • Node.js • Express • MongoDB • Docker • Nginx • Linux • Git • Codemagic CI/CD**  
+:coffee: **Coffeeholic**  
+💬 **Self Motivation and Dedication are the most important factors to reach your goals**  
+🌍 **Languages: Arabic (Native), English (Fluent), French (Fluent)**  
+:email: **anistohme@hotmail.com | anistohme71@gmail.com**  
+🔗 **Website: anistohme.com | GitHub: github.com/AnisTohme961**  
 ⚡ **Fun facts: Singing :microphone:, listening to :musical_note:, and never give up :muscle:**
-
