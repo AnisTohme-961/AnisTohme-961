@@ -11,5 +11,5 @@
 💬 **Self Motivation and Dedication are the most important factors to reach your goals**<br>
 🌍 **Languages: Arabic (Native), English (Fluent), French (Fluent)**<br>
 :email: **anistohme@hotmail.com | anistohme71@gmail.com**<br>
-🔗 **Website: 123autismschool.com | GitHub: github.com/AnisTohme961**<br>
+🔗 **Website: [123autismschool.com](https://www.123autismschool.com) | GitHub: [github.com/AnisTohme961](https://github.com/AnisTohme961)**<br>
 ⚡ **Fun facts: Singing :microphone:, listening to :musical_note:, and never give up :muscle:**
